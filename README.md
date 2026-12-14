@@ -52,6 +52,7 @@ The following SaaS platforms provide embedded accounting, automated GL operation
 | **[Finaloop](https://www.finaloop.com/)** | **$140.0M** (Valuation, 2024) / ~$10M–$16M ARR | Starter Plan starts at **$245/mo** (for brands <$1M gross revenue) | **14-Day Free Trial** (Includes 2 previous months of historical accounting free) | AI-powered real-time bookkeeping and inventory accounting platform custom-built for ecommerce & DTC brands. |
 | **[Digits](https://digits.com/)** | Venture-backed / $35M+ Funding | **$65–$250/mo** per business; $35/client/mo for accounting firms | **30-Day Free Trial** (Full platform access with live bank feeds) | Financial intelligence platform with automated bookkeeping, conversational AI ("Ask Digits"), and outcome-based firm pricing. |
 | **[Booke AI](https://booke.ai/)** | Seed-backed / Early stage | Data Entry Hub starts at **$20/client/mo** ($129/mo for single business) | **14-Day Free Trial** (No credit card required for trial) | AI Bookkeeper extension working inside QuickBooks Online and Xero for automatic OCR extraction, matching, and reconciliation. |
+| **[FeeGuard](https://feeguard.dev/)** | Bootstrapped (Veristria) | **EUR 240** one-time remediation audit (or EUR 390 3-tool bundle) | Opt-in Stripe Connect fee-leak preview | Stripe Connect revenue recovery engine that detects unreversed application fees, refund fee slippage, dispute fee mismatches, and FX margin leaks across connected accounts. |
 
 ---
 
